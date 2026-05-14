@@ -1,0 +1,6 @@
+{
+  "name": "troubleshooting-research",
+  "description": "Search GitHub issues, PRs, and forums when debugging",
+  "version": "1.3.1",
+  "author": { "name": "dsh" }
+}

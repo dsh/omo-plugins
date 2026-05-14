@@ -1,0 +1,27 @@
+{
+  "name": "omo-plugins",
+  "owner": { "name": "dsh" },
+  "metadata": {
+    "description": "Agent pipeline workflow plugins for OpenCode",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "agent-pipeline",
+      "source": "./plugins/agent-pipeline",
+      "description": "Risk-proportional review pipeline with Momus, Eris, and Aristarchus agents",
+      "category": "general",
+      "tags": ["review", "pipeline", "agents", "risk", "workflow"],
+      "version": "1.0.0"
+    },
+    {
+      "name": "troubleshooting-research",
+      "source": "./plugins/troubleshooting-research",
+      "description": "Search GitHub issues, PRs, and forums when debugging",
+      "category": "general",
+      "tags": ["debugging", "research", "github", "issues"],
+      "version": "1.0.0"
+    }
+  ]
+}

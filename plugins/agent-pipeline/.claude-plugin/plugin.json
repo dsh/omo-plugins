@@ -1,0 +1,7 @@
+{
+  "name": "agent-pipeline",
+  "description": "Risk-proportional review pipeline with Momus, Eris, and Aristarchus agents",
+  "version": "1.4.0",
+  "author": { "name": "dsh" },
+  "keywords": ["review", "pipeline", "agents", "risk", "workflow"]
+}
